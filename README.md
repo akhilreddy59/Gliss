@@ -66,3 +66,6 @@ Open `http://localhost:3000`. First screen is the loader; give it a few seconds 
 <img src="assets/divider.svg" width="100%" alt="" />
 
 Solo project, active development. No license file yet — treat the code as all-rights-reserved until one is added. Issues and forks welcome regardless.
+
+
+## Open to public contributions
