@@ -69,3 +69,4 @@ Solo project, active development. No license file yet — treat the code as all-
 
 
 ## Open to public contributions - Raise an issue to contribute
+Comeup with new improvement ideas and contribute init.
